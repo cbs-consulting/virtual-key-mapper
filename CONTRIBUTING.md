@@ -65,8 +65,8 @@ Never paste a token, a refresh token or a `proxy.key` into an issue. `vkm status
    to update your branch with `main` first. Because GitHub has few macOS runners, macOS is tested
    on `main` after the merge; to test it earlier, run "CLI checks" by hand on your branch.
 
-Dependabot's minor and patch updates to npm packages and GitHub Actions are approved and queued
-automatically once their checks pass. Major updates and pip updates wait for a maintainer.
+A maintainer adds Dependabot's updates to the merge queue once their checks pass. Nothing merges on
+its own. pip updates also need a changelog line.
 
 Do not change the version: it is raised only when a release is prepared.
 
