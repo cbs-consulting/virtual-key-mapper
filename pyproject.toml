@@ -23,7 +23,7 @@ classifiers = [
     "Topic :: Software Development",
 ]
 dependencies = [
-    "filelock==4.6.1",
+    "filelock==4.7.0",
     "keyring==25.7.0",
 ]
 
